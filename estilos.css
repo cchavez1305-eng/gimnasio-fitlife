@@ -1,0 +1,218 @@
+/*
+    COMENTARIOS EN CÓDIGO: Hoja de estilos para Gimnasio FitLife.
+    Demuestra el uso de selectores, modelo de caja y layout.
+*/
+
+/* Selector Universal: Modelo de Caja - box-sizing para todos los elementos */
+* {
+    box-sizing: border-box; /* El padding y el border NO añaden ancho/alto extra */
+    margin: 0;
+    padding: 0;
+}
+
+/* Selector de Elemento: body, html */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente más moderna */
+    line-height: 1.6;
+    background-color: #f0f4f8; /* Fondo gris muy claro azulado */
+    color: #1a2b3c; /* Texto azul oscuro */
+}
+
+/* Selector de Clase: .container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto; /* Centra el contenedor */
+}
+
+/* Estilos de header (Cabecera) */
+.main-header {
+    background: #1e3a5f; /* Azul oscuro profesional */
+    color: #fff;
+    padding: 30px 0; /* Modelo de Caja: padding */
+    text-align: center;
+    border-bottom: 5px solid #f9a826; /* Borde inferior naranja para darle vida */
+}
+
+/* Estilos de navegación (nav) */
+nav {
+    background: #2b4f7c; /* Azul medio */
+    width: 100%;
+    position: sticky; /* Barra de navegación pegajosa */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Sombra para efecto de profundidad */
+}
+
+/* Selector Descendiente: nav ul */
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 10px 0; /* Modelo de Caja: padding */
+}
+
+/* Selector Descendiente: nav ul li */
+nav ul li {
+    display: inline;
+    margin: 0 20px; /* Modelo de Caja: margin */
+}
+
+/* Selector Descendiente: nav ul li a */
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px; /* Modelo de Caja: padding */
+    font-weight: bold;
+    transition: background-color 0.3s ease; /* Transición suave para el hover */
+}
+
+/* Selector de Pseudo-clase: :hover */
+nav ul li a:hover {
+    background-color: #f9a826; /* Naranja al pasar el ratón */
+    border-radius: 5px;
+    color: #1e3a5f;
+}
+
+/* Selector de ID: #titulo-principal */
+#titulo-principal {
+    margin-bottom: 10px;
+    color: #f9a826; /* Naranja para destacar */
+    font-size: 2.5em;
+}
+
+/* --- Modelo de Caja y Layout con Grid --- */
+.section-box {
+    padding: 30px; /* Modelo de Caja: padding interno */
+    margin: 25px 0; /* Modelo de Caja: margen externo */
+    background: #fff;
+    border: 1px solid #d1d9e6; /* Modelo de Caja: borde sutil */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* Sombra suave */
+}
+
+/* Layout Sencillo: Uso de Grid para la sección de clases */
+.layout-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas para las listas de clases */
+    gap: 30px;
+}
+
+.full-width {
+    grid-column: 1 / -1; /* La tabla de precios ocupa todo el ancho */
+}
+
+/* Estilos de imágenes */
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto; /* Centra la imagen */
+    border-radius: 8px;
+    border: 2px solid #e0e7ef; /* Borde ligero */
+}
+
+/* Estilos de tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #cbd5e0;
+    padding: 12px; /* Modelo de Caja: padding */
+    text-align: left;
+}
+
+table th {
+    background-color: #e6edf5;
+    color: #1e3a5f;
+    font-weight: bold;
+}
+
+/* Selector de Clase para fila de promoción */
+.promo-row {
+    background-color: #fff5e6; /* Fondo naranja muy clarito */
+    font-weight: bold;
+}
+.promo-row td {
+    color: #b85c00; /* Texto naranja oscuro */
+}
+
+/* Estilos del formulario (form) */
+/* Selector Descendiente: #contact-form label */
+#contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+/* Selector de Atributo (dentro de descendiente) */
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form select,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px; /* Modelo de Caja: padding */
+    margin-bottom: 20px; /* Modelo de Caja: margin */
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    box-sizing: border-box; /* Reiteración del modelo de caja */
+    font-family: inherit; /* Hereda la fuente del body */
+}
+#contact-form input:focus, #contact-form select:focus, #contact-form textarea:focus {
+    outline: none; /* Quita el borde por defecto */
+    border-color: #f9a826; /* Borde naranja al enfocar */
+    box-shadow: 0 0 5px rgba(249, 168, 38, 0.5);
+}
+
+/* Selector de Clase para botón de envío y pseudo-clase */
+.submit-button {
+    background-color: #1e3a5f; /* Azul oscuro */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.submit-button:hover {
+    background-color: #f9a826; /* Naranja al pasar el ratón */
+    color: #1e3a5f;
+}
+
+/* Estilos de footer */
+.main-footer {
+    background: #1a2b3c; /* Azul casi negro */
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    border-top: 5px solid #f9a826;
+}
+.main-footer a {
+    color: #f9a826;
+    text-decoration: none;
+}
+.main-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos específicos para la lista del horario */
+#horario ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+#horario li {
+    background-color: #f8fafc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid #f9a826; /* Acento naranja */
+    border-radius: 0 4px 4px 0;
+    font-weight: 500;
+}

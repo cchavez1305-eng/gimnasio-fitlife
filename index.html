@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnasio FitLife - Transforma tu Vida</title> <!-- Título relevante -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <!-- COMENTARIO: h1 con el nombre del proyecto (tu nombre) y del gimnasio -->
+            <h1 id="titulo-principal">Gimnasio FitLife - Tu Espacio de Superación</h1>
+            <p>Descubre una nueva versión de ti mismo. Instalaciones modernas y entrenadores calificados.</p>
+        </div>
+    </header>
+
+    <!-- Menú de navegación con 4 enlaces ficticios (#) -->
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#intro">Inicio</a></li>
+                <li><a href="#clases">Clases</a></li>
+                <li><a href="#horario">Horario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <!-- Enlace al archivo XML (obligatorio) -->
+                <li><a href="datos.xml" target="_blank" class="xml-link">Ver Servicios (XML)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido principal de la página -->
+    <main class="container">
+        <!-- Sección de introducción con imagen -->
+        <section id="intro" class="section-box">
+            <h2>Bienvenido a FitLife</h2>
+            <p>En Gimnasio FitLife no solo trabajamos tu cuerpo, también tu mente y disciplina. Contamos con área de pesas, cardio y clases grupales. ¡Únete a la comunidad más fuerte de la ciudad!</p>
+            <!-- COMENTARIO: Imagen del negocio. Asegúrate de tener la imagen en una carpeta "img" -->
+            <img src="img/gimnasio.jpg" alt="Vista principal del área de pesas y cardio del Gimnasio FitLife" width="600" class="responsive-img">
+        </section>
+
+        <!-- Sección de horario de atención -->
+        <section id="horario" class="section-box">
+            <h2 class="section-title">⏰ Horario de Atención</h2>
+            <ul>
+                <li><strong>Lunes a Viernes:</strong> 6:00 AM - 11:00 PM</li>
+                <li><strong>Sábados:</strong> 8:00 AM - 8:00 PM</li>
+                <li><strong>Domingos y Festivos:</strong> 9:00 AM - 2:00 PM</li>
+            </ul>
+        </section>
+
+        <!-- Sección de Clases (reemplaza al menú) con layout grid -->
+        <section id="clases" class="section-box layout-grid">
+            <h2 class="section-title">💪 Nuestras Clases Especializadas</h2>
+
+            <div class="menu-col"> <!-- Reutilizamos la clase para mantener estilo -->
+                <h3>Clases de Alto Impacto</h3>
+                <ul>
+                    <li>CrossFit - Quema calorías extremas</li>
+                    <li>Spinning - Mejora tu resistencia</li>
+                    <li>Boxeo - Libera estrés y tonifica</li>
+                </ul>
+            </div>
+
+            <div class="menu-col">
+                <h3>Clases de Bajo Impacto</h3>
+                <ol> <!-- Usamos lista ordenada como ejemplo de <ol> -->
+                    <li>Yoga y Meditación</li>
+                    <li>Pilates en Reformer</li>
+                    <li>Adultos Mayores (60+)</li>
+                </ol>
+            </div>
+
+            <!-- Tabla con Precios de Membresías -->
+            <div class="full-width">
+                <h3>Planes y Precios</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Plan</th>
+                            <th>Descripción</th>
+                            <th>Precio Mensual</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Básico</td>
+                            <td>Acceso a área de pesas y cardio en hora valle.</td>
+                            <td>$350</td>
+                        </tr>
+                        <tr class="promo-row"> <!-- Fila con clase especial (promo-row) -->
+                            <td>Premium</td>
+                            <td>Acceso total + clases ilimitadas + entrenador 1 vez/semana.</td>
+                            <td>$650</td>
+                        </tr>
+                        <tr>
+                            <td>FitLife Dúo</td>
+                            <td>Para 2 personas (pareja o amigo). Acceso total.</td>
+                            <td>$1100</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Mapa embebido (Objeto embebido) -->
+        <section id="ubicacion" class="section-box">
+            <h2>📍 Encuéntranos</h2>
+            <p>Estamos en Av. Deportiva #123, Colonia Centro. ¡Muy cerca del parque principal!</p>
+            <!-- COMENTARIO: iframe con mapa embebido de Google Maps (ubicación ficticia) -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.4583333333335!2d-99.13320848529126!3d19.43260884487672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f92a0a7b3b2f%3A0x6b1f3b8b3f3b1b0!2sZ%C3%B3calo%2C%20Centro%2C%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses!2smx!4v1647891234567!5m2!1ses!2smx" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+
+        <!-- Formulario de contacto con validación HTML5 -->
+        <section id="contacto" class="section-box">
+            <h2 class="section-title">📧 Contáctanos para más información</h2>
+            <form id="contact-form" method="POST">
+                <!-- Campo 1: Nombre (obligatorio) -->
+                <label for="nombre">Nombre Completo *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+
+                <!-- Campo 2: Correo electrónico (tipo email, obligatorio) -->
+                <label for="correo">Correo Electrónico *</label>
+                <input type="email" id="correo" name="correo" required placeholder="tucorreo@ejemplo.com">
+
+                <!-- Campo 3: Asunto (select, obligatorio) -->
+                <label for="asunto">Asunto *</label>
+                <select id="asunto" name="asunto" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="informes">Informes sobre membresías</option>
+                    <option value="clases">Inscripción a clases</option>
+                    <option value="entrenador">Sesión con entrenador</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <!-- Campo 4: Mensaje (textarea, obligatorio, con patrón de mínimo 10 caracteres) -->
+                <label for="mensaje">Mensaje * (Mínimo 10 caracteres)</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu pregunta o comentario..." pattern=".{10,}" title="El mensaje debe tener al menos 10 caracteres."></textarea>
+
+                <!-- Botón de envío -->
+                <button type="submit" class="submit-button">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <!-- Script para guardar en localStorage (igual que el ejemplo) -->
+        <script>
+            // COMENTARIO: JavaScript para manejar el envío del formulario y guardar en localStorage
+            document.getElementById('contact-form').addEventListener('submit', function(event) {
+                event.preventDefault(); // Evita que la página se recargue
+
+                // Recolectar datos
+                const formData = {
+                    nombre: document.getElementById('nombre').value,
+                    correo: document.getElementById('correo').value,
+                    asunto: document.getElementById('asunto').value,
+                    mensaje: document.getElementById('mensaje').value,
+                    fechaEnvio: new Date().toLocaleString()
+                };
+
+                // Guardar en localStorage
+                try {
+                    localStorage.setItem('contactoGimnasioFitLife', JSON.stringify(formData));
+                    alert('¡Mensaje guardado localmente! (Datos almacenados en tu navegador)');
+                    this.reset(); // Limpia el formulario
+                    console.log('Datos guardados:', formData);
+                } catch (e) {
+                    alert('Error al guardar los datos localmente.');
+                    console.error(e);
+                }
+            });
+        </script>
+    </main>
+
+    <!-- Pie de página con el texto requerido -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2025 Gimnasio FitLife. Proyecto estudiantil.</p>
+        </div>
+    </footer>
+</body>
+</html>

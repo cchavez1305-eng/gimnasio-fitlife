@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css"?>
+<!-- 
+    COMENTARIO: Este es el archivo XML que lista los servicios del gimnasio.
+    Para visualizarlo, puedes abrirlo directamente en el navegador.
+    El HTML lo enlaza en el menú de navegación.
+-->
+<servicios_gimnasio>
+    <clase id="CLASE001">
+        <nombre>Yoga Vital</nombre>
+        <instructor>Ana flexible</instructor>
+        <horario>Lunes, Miércoles y Viernes - 8:00 AM</horario>
+        <descripcion>Mejora tu flexibilidad y encuentra el equilibrio perfecto entre mente y cuerpo.</descripcion>
+        <nivel>Principiante/Intermedio</nivel>
+    </clase>
+    <clase id="CLASE002">
+        <nombre>Spinning Intenso</nombre>
+        <instructor>Pedro fuerte</instructor>
+        <horario>Martes y Jueves - 6:00 PM</horario>
+        <descripcion>Clase de alta energía en bicicleta fija para quemar calorías y fortalecer piernas.</descripcion>
+        <nivel>Intermedio/Avanzado</nivel>
+    </clase>
+    <clase id="CLASE003">
+        <nombre>CrossFit Full Body</nombre>
+        <instructor>Carlos roca</instructor>
+        <horario>Sábados - 10:00 AM</horario>
+        <descripcion>Entrenamiento funcional de alta intensidad para trabajar todo el cuerpo.</descripcion>
+        <nivel>Avanzado</nivel>
+    </clase>
+    <clase id="CLASE004">
+        <nombre>Zumba Fitness</nombre>
+        <instructor>Laura ritmo</instructor>
+        <horario>Lunes y Miércoles - 7:00 PM</horario>
+        <descripcion>Diviértete mientras haces ejercicio con ritmos latinos y música internacional.</descripcion>
+        <nivel>Todos los niveles</nivel>
+    </clase>
+</servicios_gimnasio>
